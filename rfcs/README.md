@@ -1,6 +1,6 @@
 # Requests for Comments (RFCs)
 
-> **Status:** Active · **Version:** 1.0.0 · **Date:** 2026-11-08
+> **Status:** Active · **Version:** 1.1.0 · **Date:** 2026-12-02
 
 An RFC is the way to propose a normative or structural change. Editorial fixes do not need one.
 
@@ -8,7 +8,7 @@ An RFC is the way to propose a normative or structural change. Editorial fixes d
 
 1. Copy [`0000-template.md`](0000-template.md) to `NNNN-short-title.md`.
 2. Open a pull request with status `draft`.
-3. Announce a public comment period of at least 14 days for normative changes.
+3. Announce a public comment period under [`CHARTER.md`](../CHARTER.md) Section 8.1.
 4. Revise; summarize objections and unresolved points.
 5. Maintainers seek rough consensus under [`GOVERNANCE.md`](../GOVERNANCE.md).
 6. Record the outcome as an ADR in [`decisions/`](../decisions/README.md).

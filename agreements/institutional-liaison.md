@@ -1,6 +1,6 @@
 # Institutional Liaison Terms
 
-> **Status:** Active · **Version:** 1.0.0 · **Date:** 2026-11-08
+> **Status:** Active · **Version:** 1.1.0 · **Date:** 2026-12-02
 
 Template for research groups, labs, and companies that want to collaborate with GCAII.
 
@@ -55,5 +55,5 @@ Parties will attempt good-faith resolution. Nothing here creates a legal obligat
 
 | Party | Name | Role | Date |
 |---|---|---|---|
-| GCAII (interim Secretariat) | | | |
+| GCAII Secretariat | | | |
 | Collaborating organization | | | |

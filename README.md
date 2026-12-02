@@ -1,8 +1,10 @@
 # Global Constrained AI Initiative
 
-**Secretariat** — the canonical, durable registry for the GCAII Standards series, its conformance records, and the governance that binds them.
+**Secretariat** — the canonical, durable registry for the GCAII Conformance
+Standards series, its conformance records, and the governance that binds them.
 
-> **Status:** Active · **Version:** 1.0.0 · **Date:** 2026-11-08  
+> **Status:** Active · **Version:** 1.1.0 · **Date:** 2026-12-02  
+> **Specification:** `GCAII-STD-0001` v1.0.0, unchanged.  
 > **Institutional status:** An unincorporated research and conformance initiative. Independence is intentional: no commercial ownership, no certification authority, and no legal personality. Nothing in this repository is legal advice, a certification, or a statement of institutional authority.
 
 ## Mandate

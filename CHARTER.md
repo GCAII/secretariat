@@ -1,6 +1,6 @@
 # Charter of the Global Constrained AI Initiative
 
-> **Status:** Active · **Version:** 1.0.0 · **Date:** 2026-11-08
+> **Status:** Active · **Version:** 1.1.0 · **Date:** 2026-12-02
 > **Governing instrument.** Where documents conflict, this Charter prevails. It is not a statute or a legal instrument.
 
 ## 1. Name and status
@@ -9,9 +9,12 @@
 
 1.2 GCAII is an **unincorporated research and conformance initiative**. It is not a registered nonprofit, charity, company, or statutory body.
 
-1.3 The term **Secretariat** refers to the interim coordination group that maintains this repository. It does not describe a legal office or an employer.
+1.3 The term **Secretariat** refers to the standing procedural office that
+maintains this repository. It is not a legal office, an employer, or an agent,
+and it holds no authority over the standard.
 
-1.4 GCAII stewards the **GCAII Standards** series. The series is not a separate legal entity.
+1.4 GCAII stewards the **GCAII Conformance Standards** series. The series is not
+a separate legal entity.
 
 ## 2. Purpose
 
@@ -85,7 +88,17 @@ Where documents conflict, the higher item prevails:
 - approval by two-thirds of active maintainers;
 - a recorded ADR and an archived release.
 
-8.2 Amendments take effect only after the new version is published and archived.
+Before the first conformance declaration is recorded and while there is one
+active maintainer, the comment period may be waived by that maintainer, and the
+waiver is recorded in the ADR. The exception ends when either condition ends.
+
+8.2 Amendments take effect only after the new version is published and recorded.
+Publication means the version is committed, tagged, and entered in
+[`documents/registry.yaml`](documents/registry.yaml). A specification release
+additionally requires an archival deposit (6.2).
+
+8.3 Sections 1.2, 1.3, 8, and 9 may be amended only by unanimity of the active
+maintainers, in addition to the requirements of 8.1.
 
 ## 9. Dissolution
 

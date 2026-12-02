@@ -1,6 +1,6 @@
 # Milestones
 
-> **Status:** Active · **Version:** 1.0.0 · **Date:** 2026-11-08
+> **Status:** Active · **Version:** 1.1.0 · **Date:** 2026-12-02
 > **Non-normative administrative index.** This document records intended work. It is not a specification, a binding commitment, or an assertion of legal authority. Timelines are directional targets.
 
 ## Non-Normative Administrative Notice
@@ -29,7 +29,9 @@ Target horizon: Post-1.0.
 - [ ] Deployment of static status and disclaimer pages to public web distribution.
 - [x] Deposition of the 1.0.0 corpus on Zenodo and recording of its version DOI in the registry (2026-11-09).
 - [ ] Compilation of the normative specification into an immutable PDF artifact.
-- [x] Registration of the Zenodo community collection and minting of the release-bundle DOI (2026-11-09).
+- [x] Registration of the Zenodo community collection and minting of the release-bundle DOI for `v1.0.0` (2026-11-09).
+- [x] Pre-declaration corpus release `v1.1.0`: governance amendments and the compiled terms (2026-12-02).
+- [ ] Mirroring the corpus to a second location, required before the first declaration (Governance Section 10).
 - [ ] Establishment of public communication channels and coordination with community discovery nodes.
 - [ ] Synchronisation and mirroring of releases to the Open Science Framework project <https://osf.io/zhvm7> (project public; content mirror pending).
 
@@ -72,4 +74,3 @@ The following paths are explicitly excluded from the current operational scope:
 - Formal legal incorporation or non-profit entity registration.
 - Commercial certification marks or proprietary accreditation schemes.
 - Paid membership tiers or institutional funding models.
-

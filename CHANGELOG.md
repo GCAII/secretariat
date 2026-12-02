@@ -4,6 +4,58 @@ All notable changes to GCAII standards and governance are recorded here. Entries
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] — 2026-12-02
+
+### Added
+
+- **Permanent removal due process.** `GOVERNANCE.md` 8.1: removal requires a
+  recorded decision, an appeal, and the agreement of every other maintainer;
+  emeritus requires 12 months, notice, and the same agreement. No removal is
+  available at one maintainer, and the section applies while the initiative
+  exists.
+- **Transition protection.** `GOVERNANCE.md` 8.2: for 24 months after the third
+  maintainer is recorded, emeritus requires the subject's written consent. It
+  applies to every maintainer, is recorded, and is not renewable.
+- **Conflict route.** `GOVERNANCE.md` 5.1: when abstention would leave no
+  decision-maker, the conflict is recorded in the entry and marked
+  `conflict disclosed`.
+- **Canonical location.** `GOVERNANCE.md` 10.1: a maintainer may designate a
+  location; the designation changes the pointer, never the text.
+- **Secretariat as a standing office.** `GOVERNANCE.md` 1.2, `CHARTER.md` 1.3,
+  `MAINTAINERS.md`: standing, appointive from the third maintainer, appointed
+  after public comment by consensus of the other maintainers, with the outgoing
+  holder's endorsement recorded.
+- **Auditor appointment decay.** `GOVERNANCE.md` 1.1: appointed by the
+  maintainer of record until three, then by consensus.
+- **Constitutional thresholds.** `CHARTER.md` 8.3 and `GOVERNANCE.md` 9:
+  unanimity for Charter 1.2, 1.3, 8, 9 and Governance 1.2, 5, 8, 10.
+- **Pre-declaration waiver.** `CHARTER.md` 8.1: before the first conformance
+  declaration and while one maintainer holds the office, the comment period may
+  be waived, and the waiver is recorded in the ADR.
+- **Terms in the corpus.** `TERMS.md` is tracked from 1.1.0; it restates
+  existing conditions and adds none.
+
+### Changed
+
+- Governance and architecture published as the pre-launch fixture; no RFC held
+  (ADR-0003). RFC-0001 opens the corpus for comment and records its outcome at
+  1.2.0.
+- `GOVERNANCE.md`, `CHARTER.md`, `TERMS.md`, and `README.md` are 1.1.0, dated
+  2026-12-02. Specification text is unchanged; `GCAII-STD-0001` remains 1.0.0,
+  and no adopter re-conforms.
+- The series name is `GCAII Conformance Standards` in `CHARTER.md` 1.4 and
+  `README.md`. `ADR-0002` keeps its historical wording and is not amended.
+- `CHARTER.md` 8.2 defines the point at which an amendment takes effect.
+- `GOVERNANCE.md` 10 states the mirror as a condition to be met before the first
+  declaration, not as an existing fact.
+
+### Fixed
+
+- `TERMS.md` 7 no longer claims the file stands outside the released corpus.
+- `INDEX.md` no longer links to an RFC that does not exist, no longer lists a
+  website that has not been built, and carries no undefined markers.
+- `.github/workflows/ci.yml` retries transient link failures and runs on the Node 24 action majors; no content changed.
+
 ## [1.0.0] — 2026-11-08
 
 ### Added
