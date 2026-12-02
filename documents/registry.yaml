@@ -34,8 +34,8 @@ releases:
     date: 2026-12-02
     url: "https://github.com/GCAII/secretariat/blob/v1.1.0/GOVERNANCE.md"
     sha256: "53eb70e96266b70fa06a20ddcecf649fa38cdfc619c41860926c8cc760cbc921"
-    archive: null
-    notes: "Pre-launch fixture; no RFC held. sha256 is the digest of GOVERNANCE.md at tag v1.1.0. Version DOI is recorded after deposit."
+    archive: "10.5281/zenodo.24755454"
+    notes: "Pre-launch fixture; no RFC held. sha256 is the digest of GOVERNANCE.md at tag v1.1.0. Version DOI: 10.5281/zenodo.24755454, deposited 2026-12-02."
 
 declarations: []
 

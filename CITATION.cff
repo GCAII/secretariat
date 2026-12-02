@@ -10,6 +10,7 @@ license: CC-BY-4.0
 version: 1.1.0
 date-released: 2026-12-02
 repository-code: "https://github.com/GCAII/secretariat"
+doi: "10.5281/zenodo.24755454"
 abstract: >-
   Governance, specification, and conformance artifacts for the Global
   Constrained AI Initiative, an unincorporated research and conformance initiative

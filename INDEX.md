@@ -94,6 +94,7 @@ Templates, not executed instruments. See `agreements/README.md` for the caveat t
 | `documents/releases/` | Immutable release snapshots — [GCAII-STD-0001 v1.0.0](documents/releases/GCAII-STD-0001-1.0.0-2026-11-08/README.md) |
 | `documents/meetings/` | Notes — **no entries yet** |
 | Release DOI | [10.5281/zenodo.24089533](https://doi.org/10.5281/zenodo.24089533) — `GCAII-STD-0001` v1.0.0, deposited 2026-11-09 |
+| Release DOI | [10.5281/zenodo.24755454](https://doi.org/10.5281/zenodo.24755454) - corpus 1.1.0, deposited 2026-12-02 |
 
 ## Archive and assets
 
