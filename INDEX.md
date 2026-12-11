@@ -84,7 +84,7 @@ Templates, not executed instruments. See `agreements/README.md` for the caveat t
 | Path | What it is |
 |---|---|
 | `decisions/` | Architecture Decision Records — what was decided and why |
-| `rfcs/` | Proposals - none open. RFC-0001 opens the corpus for comment after 1.1.0 |
+| `rfcs/` | Proposals — [`0001-corpus-launch.md`](rfcs/0001-corpus-launch.md) proposed; comment window 2026-12-11 to 2027-01-15 |
 
 ## Documents
 
