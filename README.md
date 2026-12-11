@@ -52,6 +52,7 @@ Research artifacts (papers, notebooks, datasets) are published through Zenodo an
 ## Versioning and provenance
 
 - Documents carry a status (`draft`, `active`, `superseded`) and a semantic version.
+- A draft carries no version and no date. The release stamps both; a draft that carries them is already out of date.
 - Released specifications are **immutable**: corrections are published as errata or a new version, never by editing the released text.
 - The registry is **append-only**: entries are marked, never deleted.
 - Each release is registered in `documents/registry.yaml` with its SHA-256 once the release bundle exists; a DOI is added when one is assigned.

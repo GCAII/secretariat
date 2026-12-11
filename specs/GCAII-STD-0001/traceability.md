@@ -14,7 +14,8 @@ gate is CONDITIONAL, and a row without one is CORE.
 No deployment vectors are published yet. A name in the **Vector** column is
 a target, not an existing file: a requirement without a published vector can
 still be reported, but the report must state the method used (specification
-6.1).
+6.1). **None** in the Gate column marks a CORE requirement; **None** in the
+Vector column means no target is named.
 
 ## Requirements
 

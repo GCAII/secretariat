@@ -25,8 +25,13 @@ Any implementer may submit, including individuals, research groups, and commerci
 | Independent review (L3+) | Auditor | 30 days |
 | Record | Secretariat | 3 days |
 
-Targets are best effort. A volunteer project may take longer, and no
-declaration is invalid because a target was missed.
+Targets are best effort. The initiative is volunteer-run, and a review may take
+longer; no declaration is invalid because a target was missed.
+
+A review is volunteered. An L3 review is carried out by an appointed auditor
+who offers their time when one is available. It is not a service of the
+initiative, it creates no queue position, and it is not owed by the
+Secretariat. A filing remains at the level its evidence supports.
 
 ## 4. Decision
 

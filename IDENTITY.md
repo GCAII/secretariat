@@ -23,14 +23,15 @@ See [`NAME.md`](NAME.md) for what the name is and is not, and [`DISCLAIMER.md`](
 | Surface | Value | Status |
 |---|---|---|
 | Repository | `https://github.com/GCAII/secretariat` | live |
-| Website | `https://github.com/GCAII` | org profile live; no dedicated site |
+| Website | `https://standards-gcaii.codeberg.page` | live |
+| Codeberg | `https://codeberg.org/standards-gcaii` | org and published `pages` tree live |
 | Email (all purposes) | `gcaii.secretariat@outlook.com` | live |
 | ORCID | [0009-0007-6506-1516](https://orcid.org/0009-0007-6506-1516) | live |
 | OSF project | <https://osf.io/zhvm7> | live, public |
 | Zenodo (corpus) | [10.5281/zenodo.24089533](https://doi.org/10.5281/zenodo.24089533) · concept [10.5281/zenodo.24089532](https://doi.org/10.5281/zenodo.24089532) | live |
 | Zenodo (earlier papers) | [10.5281/zenodo.21815214](https://doi.org/10.5281/zenodo.21815214), [10.5281/zenodo.23310745](https://doi.org/10.5281/zenodo.23310745) | live |
-| Substack | — | Not yet created — blocked on live deployment |
-| LinkedIn | — | Not yet created — blocked on live deployment |
+| Substack | <https://gcaii.substack.com> | live, public; publication *Global Constrained AI Initiative*, held on the author's account |
+| LinkedIn | <https://www.linkedin.com/company/global-constrained-ai-initiative> | live, public; company page, not the author profile |
 
 ## Email conventions
 

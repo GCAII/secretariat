@@ -28,7 +28,7 @@ Target horizon: Post-1.0.
 
 - [ ] Deployment of static status and disclaimer pages to public web distribution.
 - [x] Deposition of the 1.0.0 corpus on Zenodo and recording of its version DOI in the registry (2026-11-09).
-- [ ] Compilation of the normative specification into an immutable PDF artifact.
+- [x] Compilation of the normative specification into an immutable PDF artifact; the v1.0.0 edition is recorded under `specs/GCAII-STD-0001/editions/`.
 - [x] Registration of the Zenodo community collection and minting of the release-bundle DOI for `v1.0.0` (2026-11-09).
 - [x] Pre-declaration corpus release `v1.1.0`: governance amendments and the compiled terms (2026-12-02).
 - [x] Deposition of the 1.1.0 corpus on Zenodo and recording of its version DOI (2026-12-02).

@@ -15,6 +15,7 @@
 | [`traceability.md`](traceability.md) | Requirement → policy → capability → vector map |
 | [`schemas/`](schemas/) | JSON Schema for machine-readable reports |
 | [`test-vectors/`](test-vectors/) | Fixed inputs and expected outputs |
+| [`editions/`](editions/) | Distribution booklet, generated from a released tag |
 | [`errata/`](errata/) | Corrections to released versions |
 | [`changelog.md`](changelog.md) | Version history |
 | [`VERSION`](VERSION) | Current version string |

@@ -15,7 +15,13 @@ An auditor should have:
 - no undisclosed commercial interest in the audited implementation;
 - a public identity and a way to verify their work.
 
-There is no formal accreditation yet. Until one exists, appointment is by maintainer consensus and is recorded in [`MAINTAINERS.md`](../MAINTAINERS.md).
+There is no formal accreditation yet. Until one exists, auditors are appointed
+by the maintainer of record; from the third active maintainer, by consensus of
+the active maintainers (GOVERNANCE.md 1.1). An appointment is recorded in
+[`MAINTAINERS.md`](../MAINTAINERS.md) with the auditor's scope and date.
+
+An auditor serves voluntarily. Appointment records a scope; it creates no duty
+to accept a review, no queue position, and no service level.
 
 ## 3. Independence
 

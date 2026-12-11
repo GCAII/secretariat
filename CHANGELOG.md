@@ -4,6 +4,36 @@ All notable changes to GCAII standards and governance are recorded here. Entries
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- **RFC-0001, corpus launch.** A proposal that makes no textual change: it
+  adopts the 1.0.0–1.1.0 lineage as the comment-backed baseline and opens a
+  public comment window of at least fourteen days, 2026-12-11 to 2027-01-15.
+  The outcome is recorded in ADR-0004. It records the L3 expiry gap and the
+  second-party term as unresolved questions.
+- **Distribution booklet.** `specs/GCAII-STD-0001/editions/` carries the v1.0.0
+  booklet and its digest. It is a rendering; `spec.md` remains normative.
+
+### Changed
+
+- `traceability.md` states the table convention explicitly: **None** in the
+  Gate column marks a CORE requirement; **None** in the Vector column means no
+  target is named. No requirement changed.
+
+### Fixed
+
+- `documents/README.md` no longer says the registry holds a single release
+  entry; it holds one per published version.
+- `programs/conformance.md` states that review is volunteered and creates no
+  queue position or obligation, matching the standard's no-service rule.
+- `programs/audit.md` mirrors the 1.1.0 appointment thresholds and records that
+  service is voluntary.
+- `INDEX.md` names RFC-0001, its status, and its comment window rather than
+  saying no RFC is open.
+- `MILESTONES.md` records the compiled booklet.
+
 ## [1.1.0] — 2026-12-02
 
 ### Added

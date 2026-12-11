@@ -29,9 +29,10 @@ tested configuration. Neither implies the other.
 
 The 1.0.0 baseline was published on 2026-11-08 and deposited on Zenodo on
 2026-11-09 as [10.5281/zenodo.24089533](https://doi.org/10.5281/zenodo.24089533)
-(version DOI; concept `10.5281/zenodo.24089532`). The registry holds one release
-entry with the bundle SHA-256 and the version DOI. The declarations list is
-empty, and that is the recorded state, not a missing record.
+(version DOI; concept `10.5281/zenodo.24089532`). The registry holds one entry
+per published version, each with its artifact digest and version DOI. The
+declarations list is empty, and that is the recorded state, not a missing
+record.
 
 A future release follows the same path: bundle, then SHA-256, then deposit,
 then entry.
