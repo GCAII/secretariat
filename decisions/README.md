@@ -11,6 +11,7 @@ Architecture and governance decisions are recorded as ADRs. An ADR is dated, imm
 | [0001](ADR-0001-record-architecture-decisions.md) | Record architecture decisions | Accepted | 2026-11-03 |
 | [0002](ADR-0002-gcaii-standards.md) | Standard identifier and namespace structure | Accepted | 2026-11-07 |
 | [0003](ADR-0003-conformance-governance.md) | Conformance governance at 1.1.0 | Accepted | 2026-12-02 |
+| [0004](ADR-0004-comment-disposition.md) | Disposition of RFC-0001 | draft | none until publication |
 
 ## Format
 
